@@ -28,7 +28,7 @@ body {
 }
 header, main, footer { width: var(--w); }
 header { font-size: clamp(1.375rem, 3vw, 1.75rem); font-weight: 600; line-height: 1.2; color: var(--red); text-wrap: balance; }
-main { align-self: center; padding: 40px 0; }
+main { align-self: center; padding: 32px 0; }
 
 .keys { display: grid; grid-template-columns: repeat(6, var(--u)); gap: var(--gap); }
 .key {
@@ -72,8 +72,14 @@ main { align-self: center; padding: 40px 0; }
 .cta:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 
 main p { max-width: 34em; margin-top: 32px; text-wrap: pretty; }
-footer { color: #444; }
-address { font-style: normal; }
+footer { color: #333; font-size: 1rem; }
+.part { white-space: nowrap; }
+.contact { display: flex; gap: 10px; font-style: normal; }
+.contact svg { flex: none; width: 24px; height: 24px; margin-top: 2px; color: var(--red); }
+a.contact { width: fit-content; min-height: 48px; align-items: center; color: var(--ink); font-weight: 600; text-decoration: none; }
+a.contact svg { margin-top: 0; }
+a.contact:hover { text-decoration: underline; }
+a.contact:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } .key { transition: none; } }
